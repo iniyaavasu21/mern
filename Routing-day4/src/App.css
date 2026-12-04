@@ -1,0 +1,99 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8fb;
+}
+
+.navbar {
+  background: #073b4c;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 17px;
+}
+
+.navbar a:hover {
+  color: #ffd166;
+}
+
+.home, .plans, .pricing {
+  text-align: center;
+  padding: 60px 25px;
+}
+
+.home {
+  background: linear-gradient(
+    135deg, #caf0f8, #ade8f4
+  );
+  min-height: 90vh;
+}
+
+.home h1 {
+  font-size: 42px;
+  color: #073b4c;
+  margin-bottom: 20px;
+}
+
+.home h3, .home p {
+  margin: 20px;
+}
+
+button {
+  background: #ef8354;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 20px;
+}
+
+.features, .travel-container,
+.price-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.features div, .travel-card,
+.price-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000015;
+  min-width: 220px;
+}
+
+.travel-card h2, .price-card h2 {
+  color: #073b4c;
+  margin-bottom: 20px;
+}
+
+.travel-card p, .price-card p {
+  margin: 15px 0;
+}
+
+.price-card h1 {
+  color: #ef8354;
+  margin: 20px 0;
+}
+
+.price-card:hover, .travel-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+} */

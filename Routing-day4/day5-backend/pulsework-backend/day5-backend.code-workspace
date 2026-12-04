@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "day5-backend",
+			"path": ".."
+		},
+		{
+			"name": "day5-frontend",
+			"path": "../../../../../day5-frontend"
+		},
+		{
+			"name": "day5-frontend",
+			"path": "day5-frontend"
+		},
+		{
+			"name": "inter1",
+			"path": "../../.."
+		}
+	],
+	"settings": {}
+}

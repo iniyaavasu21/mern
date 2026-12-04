@@ -1,0 +1,26 @@
+/* #root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  min-height: 100vh;
+  flex-wrap: wrap;
+}
+
+.course-card {
+  width: 250px;
+  padding: 20px;
+  background-color: rgb(104, 17, 17);
+  border: 2px solid #eadde9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(251, 243, 243, 0.1);
+}
+
+.course-card h2 {
+  color: #e5c9e0;
+}
+
+.course-card p {
+  color: #e6c7c7;
+  line-height: 1.5;
+} */
